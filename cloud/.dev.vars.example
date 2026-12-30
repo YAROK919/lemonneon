@@ -1,0 +1,5 @@
+# Copy this file to .dev.vars for local `npm run dev`. Never commit .dev.vars.
+OWNER_BOOTSTRAP_SECRET=replace-with-random-32-char-secret
+AI_API_KEY=replace-with-openai-compatible-api-key
+AI_BASE_URL=https://api.openai.com/v1
+AI_MODEL=gpt-4o-mini

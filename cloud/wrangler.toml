@@ -1,0 +1,13 @@
+name = "lumen-cloud"
+main = "src/index.ts"
+compatibility_date = "2025-02-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "lumen-cloud-db"
+database_id = "aca217f5-2148-48f8-aa5b-67a75ad2b6ee"
+
+[vars]
+AI_DAILY_LIMIT = "20"
+AI_STAFF_DAILY_LIMIT = "100"
+CORS_ORIGIN = "*"
